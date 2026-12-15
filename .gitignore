@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+# Anchor to repo root only. An unanchored `dist/` also matches `frontend/dist`,
+# and Hugging Face Spaces filters .gitignore'd paths out of the running
+# filesystem (honoring the match but NOT the `!frontend/dist` negations), which
+# stripped the compiled React SPA from the live Space. `/dist/` cannot match
+# `frontend/dist`, so the committed SPA is served in production.
+/dist/
+build/
+*.egg
+venv/
+.venv/
+venv_linux/
+backend/venv_linux/
+
+# Environment & Secrets (Day 50)
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Uploads
+uploads/*
+!uploads/.gitkeep
+
+# ChromaDB
+chroma_data/
+
+# Docker
+*.log
+
+# Session state (private development notes)
+session_state.md
+ELITE_LAWYER_ARCHITECTURE.md
+# Plan (private development notes)
+PLAN.md
+Sample_Freelance_Agreement_TEST.pdf
+*.pdf
+
+# Local Uploads and Temp Databases
+backend/uploads/*
+!backend/uploads/.gitkeep
+test_chroma_data/
+test_ingestion_chroma/
+desktop.ini
+
+# Internal reports & audit artifacts (kept local, not published to GitHub)
+VIBE_CODED_APP_TEST_SHEET.md
+SECURITY_REPORT.md
+FUNCTIONAL_VERIFICATION.md
+secrets.example.md
