@@ -14,8 +14,8 @@ license: mit
 
 > **An enterprise-grade autonomous legal dialectic system that audits, risk-scores, cross-examines, and negotiates complex commercial contracts with 100% data boundary isolation and zero paid cloud API dependencies.**
 
-[![CI Pipeline](https://github.com/Nipunchugh10/AI-Legal-Document-Intelligence-Platform/actions/workflows/ci.yml/badge.svg)](https://github.com/Nipunchugh10/AI-Legal-Document-Intelligence-Platform/actions/workflows/ci.yml)
-[![Live Hugging Face Space](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Spaces%20Live%20Demo-blue)](https://huggingface.co/spaces/Nipunchugh10/AI-Legal-Document-Intelligence-Platform)
+[![CI Pipeline](https://github.com/Premal-hub/AI-Legal-Doc/actions/workflows/ci.yml/badge.svg)](https://github.com/Premal-hub/AI-Legal-Doc/actions/workflows/ci.yml)
+[![Live Render Deployment](https://img.shields.io/badge/Render-Live%20Demo-46E3B7?logo=render&logoColor=white)](https://ai-legal-doc.onrender.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![FastAPI](https://img.shields.io/badge/Backend-FastAPI%200.115+-009688.svg?logo=fastapi)](https://fastapi.tiangolo.com)
 [![React 19](https://img.shields.io/badge/Frontend-React%2019%20%2B%20TypeScript-61dafb.svg?logo=react)](https://react.dev)
@@ -116,8 +116,8 @@ For comprehensive technical specifications, state machines, and data schemas, se
 ## 🚀 Getting Started
 
 ### Option 1: One-Click Instant Demo (No Setup Required)
-Access the live deployment on Hugging Face Spaces:
-👉 [**https://huggingface.co/spaces/Nipunchugh10/AI-Legal-Document-Intelligence-Platform**](https://huggingface.co/spaces/Nipunchugh10/AI-Legal-Document-Intelligence-Platform)
+Access the live deployment on Render:
+👉 [**https://ai-legal-doc.onrender.com**](https://ai-legal-doc.onrender.com)
 
 Click the **⚡ Try Demo** button on the login screen to explore the pre-seeded legal portfolio instantly:
 - **Demo User:** `demo@legalai.com` (Password: `DemoPassword2026!`)
@@ -129,8 +129,8 @@ Click the **⚡ Try Demo** button on the login screen to explore the pre-seeded 
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Nipunchugh10/AI-Legal-Document-Intelligence-Platform.git
-cd AI-Legal-Document-Intelligence-Platform
+git clone https://github.com/Premal-hub/AI-Legal-Doc.git
+cd AI-Legal-Doc
 
 # 2. Configure environment variables
 cp .env.example .env
